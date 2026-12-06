@@ -1,5 +1,5 @@
 public class HelloWorld  {
-    static void main() {
+    public static void main(String[] args) {
         System.out.println("HelloWorld");
     }
 }
